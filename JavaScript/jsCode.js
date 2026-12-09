@@ -84,7 +84,7 @@ var expect = function (val) {
 /**
  * expect(5).toBe(5); // true
  * expect(5).notToBe(5); // throws "Equal"
- */
+ 
 
 var createCounter = function (init) {
   let count = init;
@@ -106,3 +106,21 @@ const counter = createCounter(5);
 console.log(counter.increment()); // 6
 console.log(counter.reset()); // 5
 console.log(counter.decrement()); // 4
+*/
+
+// 2635. Apply Transform Over Each Element in Array
+
+const arr = [1, 2, 3];
+const fn = function plusone(n) {
+  return n + 1;
+};
+
+var map = function (arr, fn) {
+  const returnedArray = new Array(arr.length);
+  for (let i = 0; i < arr.length; i++) {
+    returnedArray[i] = fn(arr[i], i);
+  }
+  return returnedArray;
+};
+
+console.log(map(arr, fn));
