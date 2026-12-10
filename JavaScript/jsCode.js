@@ -106,7 +106,7 @@ const counter = createCounter(5);
 console.log(counter.increment()); // 6
 console.log(counter.reset()); // 5
 console.log(counter.decrement()); // 4
-*/
+
 
 // 2635. Apply Transform Over Each Element in Array
 
@@ -124,3 +124,22 @@ var map = function (arr, fn) {
 };
 
 console.log(map(arr, fn));
+*/
+
+const arr = [0,10,20,30];
+const fn = function greaterThan10(n) {
+  return n > 10;
+}
+
+console.log(fn(arr[0]));
+
+var filter = function (arr, fn) {
+  const filtered = new Array();
+  for (let i = 0; i < arr.length; i++) {
+    if(fn(arr[i],i)){
+      filtered.push(arr[i]);
+    }
+  }
+  return filtered;
+};
+console.log(filter(arr, fn));
