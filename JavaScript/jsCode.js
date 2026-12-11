@@ -124,7 +124,8 @@ var map = function (arr, fn) {
 };
 
 console.log(map(arr, fn));
-*/
+
+// 2634. Filter Elements from Array
 
 const arr = [0,10,20,30];
 const fn = function greaterThan10(n) {
@@ -143,3 +144,25 @@ var filter = function (arr, fn) {
   return filtered;
 };
 console.log(filter(arr, fn));
+
+*/
+
+// 2626. Array Reduce Transformation
+
+const nums = [1,2,3,4];
+const fn = function sum(accm, curr){
+  return accm + curr;
+};
+
+var reduce = function(arr, fn, init){
+  if(arr.length === 0){
+    return init;
+  }
+  
+  for(let i = 0; i < arr.length; i++){
+    init = fn(init, arr[i]);
+  }
+  return init;
+}
+
+console.log(reduce(nums, fn, 0));
