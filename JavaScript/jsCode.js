@@ -145,7 +145,6 @@ var filter = function (arr, fn) {
 };
 console.log(filter(arr, fn));
 
-*/
 
 // 2626. Array Reduce Transformation
 
@@ -166,3 +165,21 @@ var reduce = function(arr, fn, init){
 }
 
 console.log(reduce(nums, fn, 0));
+*/
+
+//  2629. Function Composition
+
+
+var compose = function(functions) {
+
+  return function(x){
+    for(let i = functions.length - 1; i <= 0; i--){
+      x = functions[i](x);
+    }
+    return x;
+  }
+};
+
+const fn = compose([x => x + 1, x => 2 * x])
+// fn(4) // 9
+console.log(fn(4));
