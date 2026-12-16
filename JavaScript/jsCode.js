@@ -165,7 +165,7 @@ var reduce = function(arr, fn, init){
 }
 
 console.log(reduce(nums, fn, 0));
-*/
+
 
 //  2629. Function Composition
 
@@ -183,3 +183,15 @@ var compose = function(functions) {
 const fn = compose([x => x + 1, x => 2 * x])
 // fn(4) // 9
 console.log(fn(4));
+*/
+// 2703. Return Length of Arguments Passed
+
+var argumentsLength = function(...args) {
+    let counter = args.length;
+
+    console.log(args);
+    console.log(counter);
+};
+
+
+argumentsLength(1, 2, 3); // 3
