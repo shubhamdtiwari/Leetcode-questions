@@ -5,7 +5,7 @@ import java.util.List;
 
 public class letterCombinationOfPhoneNumber17 {
     public static void main(String[] args) {
-        
+        System.out.println();
     }
 
     static List<String> comb(String p, String up) {
